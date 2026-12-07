@@ -267,7 +267,6 @@ img{
   margin: 40px auto;
   padding: 0 15px;
 }
-}
 .link-button {
   margin: 60px auto;
   max-width: 600px;
@@ -276,14 +275,13 @@ img{
   gap: 12px;
   align-items: center;
   padding: 20px;
-  background: white;
   border-radius: 12px;
   box-shadow: 0 6px 16px rgba(0,0,0,0.1);
 }
 
 .link-button a {
   text-decoration: none;
-  background: #2ecc71;
+  background: #555;
   color: white;
   padding: 12px 18px;
   border-radius: 8px;
